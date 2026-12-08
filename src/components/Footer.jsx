@@ -69,7 +69,7 @@ function Footer() {
 
       <div className="border-t border-[#348921]/20">
         <div className="mx-auto flex max-w-[1440px] flex-col gap-2 px-5 py-5 text-xs text-[#348921] sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10">
-          <p>© {new Date().getFullYear()} Constrochem. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Constrochem Resource Pvt Ltd. All rights reserved.</p>
           <p>Building better chemistry.</p>
         </div>
       </div>
