@@ -3,14 +3,20 @@ import ChemicalMotion from '../components/ChemicalMotion'
 import Navbar from '../components/Navbar.jsx'
 import Footer from '../components/Footer.jsx'
 import heroImage from '../assets/hero imged.png'
+import adhesivesImage from '../assets/home indusries/Adhesives & Sealants.png'
+import lubricantsImage from '../assets/home indusries/Lubricants.png'
+import paintsImage from '../assets/home indusries/Paints & Coatings.png'
+import plasticsImage from '../assets/home indusries/Plastics & Polymers.png'
+import printingInksImage from '../assets/home indusries/Printing Inks.png'
+import rubberImage from '../assets/home indusries/Rubber & Tyres.png'
 
 const industries = [
-  { slug: 'paints-coatings', title: 'Paints & Coatings', description: 'Materials for coating and surface-protection formulations.', image: 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=1000&q=85', alt: 'Paint and coating materials', Icon: Paintbrush },
-  { slug: 'printing-inks', title: 'Printing Inks', description: 'Chemical materials and additives for printing ink applications.', image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=85', alt: 'Printing inks and colour materials', Icon: FlaskConical },
-  { slug: 'adhesives-sealants', title: 'Adhesives & Sealants', description: 'Resins, curing agents and ingredients for adhesive formulations.', image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=85', alt: 'Industrial tools and adhesive application', Icon: Building2 },
-  { slug: 'plastics-polymers', title: 'Plastics & Polymers', description: 'Selected additives and materials for polymer applications.', image: 'https://images.unsplash.com/photo-1605600659873-d808a13e4d9a?auto=format&fit=crop&w=1000&q=85', alt: 'Plastic polymer pellets', Icon: Boxes },
-  { slug: 'rubber-tyres', title: 'Rubber & Tyres', description: 'Industrial chemical solutions for rubber processing and tyre applications.', image: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1000&q=85', alt: 'Automotive tyres and rubber applications', Icon: CircleDot },
-  { slug: 'lubricants', title: 'Lubricants', description: 'Explore additives and chemical ingredients for lubricant formulations.', image: 'https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1000&q=85', alt: 'Industrial machinery and lubrication', Icon: Factory },
+  { slug: 'paints-coatings', title: 'Paints & Coatings', description: 'Materials for coating and surface-protection formulations.', image: paintsImage, alt: 'Paint colours and coating materials', Icon: Paintbrush },
+  { slug: 'printing-inks', title: 'Printing Inks', description: 'Chemical materials and additives for printing ink applications.', image: printingInksImage, alt: 'Printing inks and colour materials', Icon: FlaskConical },
+  { slug: 'adhesives-sealants', title: 'Adhesives & Sealants', description: 'Resins, curing agents and ingredients for adhesive formulations.', image: adhesivesImage, alt: 'Industrial tools and adhesive application', Icon: Building2 },
+  { slug: 'plastics-polymers', title: 'Plastics & Polymers', description: 'Selected additives and materials for polymer applications.', image: plasticsImage, alt: 'Polypropylene plastic granules', Icon: Boxes },
+  { slug: 'rubber-tyres', title: 'Rubber & Tyres', description: 'Industrial chemical solutions for rubber processing and tyre applications.', image: rubberImage, alt: 'Automotive tyres and rubber applications', Icon: CircleDot },
+  { slug: 'lubricants', title: 'Lubricants', description: 'Explore additives and chemical ingredients for lubricant formulations.', image: lubricantsImage, alt: 'Industrial machinery and lubrication', Icon: Factory },
 ]
 
 const serviceFeatures = [
@@ -46,7 +52,7 @@ function IndustriesPage() {
             </div>
           </div>
         </div>
-        <a href="#industry-focus" aria-label="Explore industries" className="absolute bottom-0 right-0 hidden h-40 w-28 flex-col items-center justify-center gap-3 bg-[#348921] text-[9px] font-semibold uppercase tracking-[.16em] text-white transition hover:bg-[#348921] lg:flex"><span className="whitespace-nowrap [writing-mode:vertical-rl]">Chemistry for Progress</span><ArrowRight size={18} className="rotate-90" /></a>
+        <a href="#industry-focus" aria-label="Explore industries" className="absolute bottom-5 right-5 hidden h-36 w-24 flex-col items-center justify-center gap-3 rounded-sm bg-[#348921] text-[9px] font-semibold uppercase tracking-[.16em] text-white transition hover:bg-[#348921] lg:flex"><span className="whitespace-nowrap [writing-mode:vertical-rl]">Chemistry for Progress</span><ArrowRight size={18} className="rotate-90" /></a>
       </section>
 
       <section id="industry-focus" className="relative isolate overflow-hidden bg-[#FFFFFF] px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">

@@ -3,7 +3,21 @@ import { ArrowRight, BadgeHelp, FlaskConical, Handshake, Headset, LoaderCircle }
 import { motion, useReducedMotion } from 'framer-motion'
 import contactImage from '../assets/contact/Modern Executive Office Overlooking Port.png'
 
-const products = ['Wax Products', 'UV Products', 'Carbon Black', 'Antioxidants', 'Speciality Grade', 'Soda Ash', 'Curing Agents', 'Other Products', 'General Inquiry']
+const productCategories = [
+  'Fine Organics',
+  'Micronized Waxes',
+  'Resins & Rosin',
+  'Epoxy Resins & Hardener',
+  'UV Monomers',
+  'Photoinitiators',
+  'Pigments',
+  'Antioxidants',
+  'Plasticizers',
+  'Surfactants & Chemical Intermediates',
+  'Reliance Industries',
+  'Other Specialty Chemicals',
+  'General Inquiry',
+]
 const services = [
   { title: 'Product Inquiries', detail: 'Get detailed information', Icon: FlaskConical },
   { title: 'Technical Support', detail: 'Expert guidance', Icon: Headset },
@@ -57,7 +71,7 @@ function ContactForm() {
             <label className={labelClass}>Your Email *<input autoComplete="email" type="email" name="email" value={values.email} onChange={update} className={inputClass('email')} aria-invalid={Boolean(errors.email)} />{errorText('email')}</label>
             <label className={labelClass}>Contact Number *<input autoComplete="tel" type="tel" name="phone" value={values.phone} onChange={update} className={inputClass('phone')} aria-invalid={Boolean(errors.phone)} />{errorText('phone')}</label>
             <label className={labelClass}>Country<select name="country" value={values.country} onChange={update} className={inputClass('country')}><option value="">Select country</option><option>India</option><option>United Arab Emirates</option><option>United States</option><option>United Kingdom</option><option>Other</option></select></label>
-            <label className={labelClass}>Product Interest<select name="interest" value={values.interest} onChange={update} className={inputClass('interest')}><option value="">Select product</option>{products.map((product) => <option key={product}>{product}</option>)}</select></label>
+            <label className={labelClass}>Product Category<select name="interest" value={values.interest} onChange={update} className={inputClass('interest')}><option value="">Select category</option>{productCategories.map((category) => <option key={category}>{category}</option>)}</select></label>
             <label className={`${labelClass} sm:col-span-2`}>Your Message *<textarea name="message" value={values.message} onChange={update} rows="4" className={`${inputClass('message')} py-3`} aria-invalid={Boolean(errors.message)} />{errorText('message')}</label>
             {status === 'error' && <p role="alert" className="text-xs font-medium text-[#348921] sm:col-span-2">Please correct the highlighted fields.</p>}
             {status === 'demo' && <p role="status" className="rounded-xl bg-white px-4 py-3 text-xs leading-5 text-[#348921] sm:col-span-2">Demo only: your details have not been sent. Connect this form to a backend service to enable delivery.</p>}

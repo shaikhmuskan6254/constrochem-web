@@ -104,6 +104,7 @@ export default function Navbar({
     }`
 
   return (
+    <>
     <header
       className="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/95 shadow-[0_3px_18px_rgba(16,43,58,0.035)] backdrop-blur-xl"
       onKeyDown={(event) => {
@@ -299,6 +300,8 @@ export default function Navbar({
         </nav>
       )}
 
+    </header>
+
       <a
         href={`https://wa.me/918291005588?text=${whatsappMessage}`}
         target="_blank"
@@ -310,6 +313,6 @@ export default function Navbar({
         <WhatsAppMark />
         <span className="pointer-events-none absolute right-[calc(100%+10px)] whitespace-nowrap rounded-full bg-[#102B3A] px-3 py-2 text-xs font-semibold text-white opacity-0 shadow-lg transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">Chat with us</span>
       </a>
-    </header>
+    </>
   )
 }
